@@ -9,10 +9,10 @@ requirements = python3,kivy==2.3.0,pyjnius,android,usb4a,usbserial4a
 orientation = portrait
 fullscreen = 0
 android.permissions = INTERNET,USB_PERMISSION
-android.api = 33
+android.api = 30
 android.minapi = 21
 android.ndk = 25b
-android.build_tools_version = 34.0.0
+android.build_tools_version = 30.0.3
 android.archs = arm64-v8a
 android.allow_backup = True
 android.accept_sdk_license = True
