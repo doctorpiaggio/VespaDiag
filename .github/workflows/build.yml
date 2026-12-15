@@ -20,7 +20,9 @@ jobs:
         run: |
           sudo apt-get update
           sudo apt-get install -y git zip unzip openjdk-17-jdk autoconf libtool pkg-config zlib1g-dev libncurses5-dev libncursesw5-dev cmake libffi-dev libssl-dev
-          pip install --upgrade git+https://github.com cython==0.29.36 virtualenv
+          REPO="kivy/buildozer.git"
+          git clone "https://github.com"
+          pip install ./buildozer cython==0.29.36 virtualenv
 
       - name: Compilar APK con Buildozer
         run: |
